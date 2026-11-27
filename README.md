@@ -23,6 +23,13 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+OU 
+
+```python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install pandas numpy matplotlib ipykernel
+```
+
 Abra `notebooks/01_estatistica_descritiva_preprocessamento.ipynb` no VS Code, selecione o kernel da `.venv` e use **Run All**.
 O notebook calcula os caminhos a partir da raiz do repositório e funciona rodando da raiz ou de `notebooks/`.
 
